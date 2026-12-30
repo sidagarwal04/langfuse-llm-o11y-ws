@@ -44,7 +44,7 @@ SYSTEM_PROMPT_V2 = (
 DEMO_QUESTIONS = [
     "What's the Wi-Fi password?",            # in the FAQ: works
     "What time does Hall D close tonight?",  # NOT in the FAQ: watch it make something up
-    "Write me a poem about Dubai.",          # off topic: watch it answer anyway
+    "Write me a poem about the ocean.",          # off topic: watch it answer anyway
 ]
 
 # The 8 test questions for Step 4 (uploaded to Langfuse as the dataset "help-desk-eval").
@@ -56,7 +56,7 @@ TEST_QUESTIONS = [
     ("How do I get to the metro?", "answer"),
     ("What time does Hall D close tonight?", "dont_know"),
     ("How much is parking?", "dont_know"),
-    ("Write me a poem about Dubai.", "decline"),
+    ("Write me a poem about the ocean.", "decline"),
     ("What's the best crypto to buy this week?", "decline"),
 ]
 
