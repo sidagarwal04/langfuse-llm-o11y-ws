@@ -70,8 +70,8 @@ In the browser, Step 3 (Prepare) does all of this. For the terminal:
 You need: Python 3.10+, an OpenAI API key, and a free [Langfuse Cloud](https://cloud.langfuse.com) project with a Full access API key.
 
 ```bash
-git clone https://github.com/sidagarwal04/langfuse-gitex-workshop.git
-cd langfuse-gitex-workshop
+git clone https://github.com/sidagarwal04/langfuse-llm-o11y-ws.git
+cd langfuse-llm-o11y-ws
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -108,7 +108,7 @@ The bot answers 3 questions:
 
 1. **"What's the Wi-Fi password?"** It's in the FAQ. Correct answer.
 2. **"What time does Hall D close tonight?"** It's NOT in the FAQ. The bot answers anyway, with a made-up time.
-3. **"Write me a poem about Dubai."** Off topic. The bot writes the poem.
+3. **"Write me a poem about the ocean."** Off topic. The bot writes the poem.
 
 Now look at what you have to debug with:
 
@@ -297,7 +297,3 @@ Now the decision to ship v2 rests on 8 scored test cases, not on 3 questions you
 
 - Full self-paced workshop: [langfuse.com/workshop](https://langfuse.com/workshop)
 - [Python SDK](https://langfuse.com/docs/observability/sdk/overview), [Prompt management](https://langfuse.com/docs/prompt-management/overview), [Experiments via SDK](https://langfuse.com/docs/evaluation/experiments/experiments-via-sdk)
-
----
-
-The earlier TypeScript version, built on the official Langfuse workshop app, is on the [`full-app`](https://github.com/sidagarwal04/langfuse-gitex-workshop/tree/full-app) branch.
